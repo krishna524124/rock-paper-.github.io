@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rock Paper Scissors Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>🏆 Rock Paper Scissors Online</h1>
+  <p id="status">Waiting for other player to join...</p>
+
+  <!-- GAME BUTTONS -->
+  <div class="game-buttons">
+    <button onclick="playMove('rock')">🪨 Rock</button>
+    <button onclick="playMove('paper')">📄 Paper</button>
+    <button onclick="playMove('scissors')">✂️ Scissors</button>
+  </div>
+
+  <!-- RESULT -->
+  <h2 id="result"></h2>
+
+  <!-- CHAT ICON BUTTON -->
+  <div class="chat-icon" onclick="toggleChat()">
+    💬
+  </div>
+
+  <!-- CHAT BOX -->
+  <div id="chatWindow" class="chat-window">
+    <div class="chat-header">
+      Chat
+      <span onclick="toggleChat()">✖</span>
+    </div>
+
+    <div id="chatBox" class="chat-box"></div>
+
+    <div class="chat-input-area">
+      <input id="chatInput" placeholder="Type a message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>

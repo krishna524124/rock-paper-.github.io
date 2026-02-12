@@ -1,0 +1,98 @@
+body {
+  font-family: Arial;
+  background: #111827;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 40px;
+}
+
+#status {
+  color: gray;
+}
+
+.game-buttons {
+  margin-top: 60px;
+}
+
+button {
+  padding: 20px 40px;
+  margin: 15px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #1f2937;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: orange;
+}
+
+#result {
+  margin-top: 30px;
+  font-size: 25px;
+}
+
+/* CHAT ICON */
+.chat-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: orange;
+  color: white;
+  font-size: 30px;
+  padding: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* CHAT WINDOW */
+.chat-window {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 300px;
+  height: 400px;
+  background: #1f2937;
+  border-radius: 15px;
+  display: none;
+  flex-direction: column;
+}
+
+.chat-header {
+  background: orange;
+  padding: 10px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.chat-box {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.chat-input-area {
+  display: flex;
+}
+
+.chat-input-area input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+}
+
+.chat-input-area button {
+  background: orange;
+  border-radius: 0;
+}
